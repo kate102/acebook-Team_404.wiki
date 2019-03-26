@@ -1,0 +1,1 @@
+Running The Server : bin/rails server
